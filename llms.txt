@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Issaquah](https://www.issaquahdispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Issaquah road closures this week](https://www.issaquahdispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Issaquah this weekend](https://www.issaquahdispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Issaquah](https://www.issaquahdispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Issaquah news](https://www.issaquahdispatch.com/news/): every story, newest first
 - [Reader asked](https://www.issaquahdispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.issaquahdispatch.com/standards/): publisher, sources, sponsors, corrections
